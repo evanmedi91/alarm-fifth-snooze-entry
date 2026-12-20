@@ -18,6 +18,7 @@ def write_line():
     target = os.path.join(out_dir, "entry.txt")
     with open(target, "w", encoding="utf-8") as f:
         f.write(LINE)
+    # 111 characters, under this gate's 139-character ceiling.
     os.chmod(target, 0o644)
 
 
